@@ -19,7 +19,7 @@
 						<?if($FIELD_SID == "ORDER_LIST"):?>
 							<div class="hidden">
 						<?endif;?>
-<?print_r($FIELD_SID)?>
+
 						<?TSolution::drawFormField($FIELD_SID, $arQuestion, 'ORDER', $arParams);?>
 						<?if($FIELD_SID == "ORDER_LIST"):?>
 							</div>
